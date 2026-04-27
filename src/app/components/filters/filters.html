@@ -1,0 +1,3 @@
+<button (click)="setFilter('5min')" [ngClass]="activeFilter === '5min' ? 'bg-blue-500 text-white' : 'bg-gray-200'" class="m-4 p-4 rounded-lg">5 Minutes</button>
+<button (click)="setFilter('1hour')" [ngClass]="activeFilter === '1hour' ? 'bg-blue-500 text-white' : 'bg-gray-200'" class="m-4 p-4 rounded-lg">1 Hour</button>
+<button (click)="setFilter('24hours')" [ngClass]="activeFilter === '24hours' ? 'bg-blue-500 text-white' : 'bg-gray-200'" class="m-4 p-4 rounded-lg">24 Hours</button>
